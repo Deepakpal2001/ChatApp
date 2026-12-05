@@ -1,6 +1,4 @@
-# Chat App
-
-## About Project
+## Chat App
 A real-time chat application built using the MERN Stack.
 
 ## Live Demo
@@ -28,4 +26,4 @@ https://chatapp-eync.onrender.com/
 4. Run the application
 
 ## Author
-Your Name
+Deepak Pal
