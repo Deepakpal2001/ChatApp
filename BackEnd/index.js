@@ -1,0 +1,45 @@
+import express from "express";
+import dotenv from "dotenv";
+import mongoose from "mongoose";
+import cors from "cors";
+import cookieParser from "cookie-parser";
+import connectToDB from "./db/connectToDB.js";
+import path from "path";
+
+import userRoute from "./routes/user.route.js";
+import messageRoute from "./routes/message.route.js";
+import { app, server } from "./SocketIO/server.js";
+
+dotenv.config();
+const PORT = process.env.PORT || 4001;
+
+// middleware
+app.use(express.json());
+app.use(cookieParser());
+app.use(cors());
+
+
+
+
+
+
+// routes
+app.use("/api/user", userRoute);
+app.use("/api/message", messageRoute);
+
+// ---------------- code for deployment ---------------------
+if(process.env.NODE_ENV === "production"){
+  const dirPath = path.resolve();
+
+  app.use(express.static("./FrontEnd/dist"));
+  app.get("*",(req,res) =>{
+    res.sendFile(path.resolve(dirPath, "./FrontEnd/dist","index.html"));
+  })
+}
+
+
+// server
+server.listen(PORT, () => {
+  connectToDB();
+  console.log(`Server is Running on port ${PORT}`);
+});
