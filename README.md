@@ -25,5 +25,5 @@ Link: https://chatapp-eync.onrender.com/
 3. Configure environment variables
 4. Run the application
 
-## 👤 Author
+## 👤 Developer
 Deepak Pal
