@@ -1,16 +1,16 @@
-## Chat App
+## 💬 Chat App
 A real-time chat application built using the MERN Stack.
 
-## Live Demo
-https://chatapp-eync.onrender.com/
+## 🌐 Live Demo
+Link: https://chatapp-eync.onrender.com/
 
-## Features
+## ✨ Features
 - User Registration & Login
 - Real-time Messaging
 - One-to-One Chat
 - Responsive Design
 
-## Technologies Used
+## 🛠️ Technologies Used
 - React.js
 - Node.js
 - Express.js
@@ -18,12 +18,12 @@ https://chatapp-eync.onrender.com/
 - Socket.io
 - Tailwind CSS
 
-## Installation
+## ⚙️ Installation
 
 1. Clone the repository
 2. Install dependencies
 3. Configure environment variables
 4. Run the application
 
-## Author
+## 👤 Author
 Deepak Pal
